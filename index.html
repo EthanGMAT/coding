@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>背单词网页版</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>背单词</h1>
+      <p class="subtitle">随机填空，练习拼写</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="word-display" id="wordDisplay">加载中...</div>
+        <div class="meaning" id="meaning">-</div>
+        <div class="stats" aria-label="练习统计">
+          <div class="stat">
+            <span class="label">已答</span>
+            <span class="value" id="attemptCount">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">正确</span>
+            <span class="value" id="correctCount">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">正确率</span>
+            <span class="value" id="accuracy">0%</span>
+          </div>
+        </div>
+        <label class="input-group" for="answerInput">
+          <span>补全单词：</span>
+          <input id="answerInput" type="text" autocomplete="off" placeholder="输入完整单词" />
+        </label>
+        <div class="actions">
+          <button id="checkBtn">提交答案</button>
+          <button id="nextBtn" class="secondary">下一题</button>
+        </div>
+        <div class="feedback" id="feedback"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
